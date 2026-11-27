@@ -45,6 +45,7 @@ session_start();
         <h3>Canvas BMG</h3>
         <p class="muted">Mapa do modelo de negócio em 9 blocos.</p>
         <a class="btn navy" href="canvas.php">Abrir</a>
+        <h1>MUDANÇA DO YKARO<h1>
       </article>
     </div>
   </section>
